@@ -1,4 +1,4 @@
-<img src="./header.gif" alt="" width="100%">
+<a href="https://kin-n.github.io"><img src="./header.gif" alt="Kin Nguyen portfolio" width="100%"></a>
 
 # Hi, I'm Kin. I turn messy data into clear answers.
 
